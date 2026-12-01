@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETED",
+  "elapsed_seconds": 141.23,
+  "species": [
+    "tjupan_bacillus_subtilis",
+    "tjupan_baumannii",
+    "tjupan_bradyrhizobium",
+    "tjupan_diphtheria",
+    "tjupan_escherichia_coli",
+    "tjupan_staphylococcus"
+  ],
+  "seeds": [
+    20261005,
+    20261006
+  ],
+  "projected_reference_sites": 462,
+  "verified_motifs_count": 24
+}

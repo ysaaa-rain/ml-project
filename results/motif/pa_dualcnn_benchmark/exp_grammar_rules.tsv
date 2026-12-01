@@ -1,0 +1,37 @@
+species	species_short	rule_type	rule_id	formula	gap_min	gap_max
+tjupan_bacillus_subtilis	B. subtilis	R_single	tjupan_bacillus_subtilis_S1	FWD(KGGTATAATA) in TSS[-20, -9] (score>2.54)		
+tjupan_bacillus_subtilis	B. subtilis	R_single	tjupan_bacillus_subtilis_S2	FWD(TAYTATAA) in TSS[-19, -2] (score>2.65)		
+tjupan_bacillus_subtilis	B. subtilis	R_single	tjupan_bacillus_subtilis_S3	FWD(AAGGAGG) in TSS[-3, 13] (score>4.61)		
+tjupan_bacillus_subtilis	B. subtilis	R_pair	tjupan_bacillus_subtilis_P1	TTTTTTTG[-51,-22] -> gap[4,28] -> KGGTATAATA[-20,-9]	4.0	28.0
+tjupan_bacillus_subtilis	B. subtilis	R_pair	tjupan_bacillus_subtilis_P2	KGGTATAATA[-20,-9] -> gap[4,18] -> AAGGAGG[-3,13]	4.0	18.0
+tjupan_bacillus_subtilis	B. subtilis	R_pair	tjupan_bacillus_subtilis_P3	TTTTTTTG[-51,-22] -> gap[7,31] -> TAYTATAA[-19,-2]	7.0	31.0
+tjupan_baumannii	A. baumannii	R_single	tjupan_baumannii_S1	FWD(GBTAWAAT) in TSS[-20, -3] (score>2.60)		
+tjupan_baumannii	A. baumannii	R_single	tjupan_baumannii_S2	FWD(TTATGATA) in TSS[-37, -9] (score>5.15)		
+tjupan_baumannii	A. baumannii	R_single	tjupan_baumannii_S3	FWD(TTTKWTATCA) in TSS[-48, -23] (score>4.99)		
+tjupan_baumannii	A. baumannii	R_pair	tjupan_baumannii_P1	TTATGATA[-37,-9] -> gap[2,15] -> GBTAWAAT[-20,-3]	2.0	15.0
+tjupan_baumannii	A. baumannii	R_pair	tjupan_baumannii_P2	TTTKWTATCA[-48,-23] -> gap[4,22] -> GBTAWAAT[-20,-3]	4.0	22.0
+tjupan_baumannii	A. baumannii	R_pair	tjupan_baumannii_P3	TTTTATCG[-48,-21] -> gap[7,23] -> GBTAWAAT[-20,-3]	7.0	23.0
+tjupan_bradyrhizobium	B. japonicum	R_single	tjupan_bradyrhizobium_S1	FWD(VDBRTAG) in TSS[-48, -22] (score>3.15)		
+tjupan_bradyrhizobium	B. japonicum	R_single	tjupan_bradyrhizobium_S2	FWD(ADGTAAYCG) in TSS[-48, -24] (score>4.74)		
+tjupan_bradyrhizobium	B. japonicum	R_single	tjupan_bradyrhizobium_S3	FWD(TTGWCGWKGD) in TSS[-49, -23] (score>5.09)		
+tjupan_bradyrhizobium	B. japonicum	R_pair	tjupan_bradyrhizobium_P1	TTAGMATA[-47,-23] -> gap[3,20] -> ATWTACVA[-35,-8]	3.0	20.0
+tjupan_bradyrhizobium	B. japonicum	R_pair	tjupan_bradyrhizobium_P2	ADGTAAYCG[-48,-24] -> gap[2,20] -> ATWTACVA[-35,-8]	2.0	20.0
+tjupan_bradyrhizobium	B. japonicum	R_pair	tjupan_bradyrhizobium_P3	TTGWCGWKGD[-49,-23] -> gap[5,28] -> HACBGKTTGA[-24,0]	5.0	28.0
+tjupan_diphtheria	C. diphtheriae	R_single	tjupan_diphtheria_S1	FWD(GSTASRVT) in TSS[-19, -10] (score>2.28)		
+tjupan_diphtheria	C. diphtheriae	R_single	tjupan_diphtheria_S2	FWD(KGTAGBCT) in TSS[-19, 0] (score>1.61)		
+tjupan_diphtheria	C. diphtheriae	R_single	tjupan_diphtheria_S3	FWD(ABVATGG) in TSS[-16, 0] (score>4.63)		
+tjupan_diphtheria	C. diphtheriae	R_pair	tjupan_diphtheria_P1	GSTASRVT[-19,-10] -> gap[3,11] -> GBTATGAA[-13,9]	3.0	11.0
+tjupan_diphtheria	C. diphtheriae	R_pair	tjupan_diphtheria_P2	TTTGGGATA[-34,-11] -> gap[2,8] -> GSTASRVT[-19,-10]	2.0	8.0
+tjupan_diphtheria	C. diphtheriae	R_pair	tjupan_diphtheria_P3	CCCCATTW[-60,-34] -> gap[12,35] -> GSTASRVT[-19,-10]	12.0	35.0
+tjupan_escherichia_coli	E. coli	R_single	tjupan_escherichia_coli_S1	FWD(TATACT) in TSS[-20, 0] (score>2.15)		
+tjupan_escherichia_coli	E. coli	R_single	tjupan_escherichia_coli_S2	FWD(HRATAAAA) in TSS[-24, 2] (score>5.37)		
+tjupan_escherichia_coli	E. coli	R_single	tjupan_escherichia_coli_S3	FWD(CTGRTATA) in TSS[-23, -1] (score>4.87)		
+tjupan_escherichia_coli	E. coli	R_pair	tjupan_escherichia_coli_P1	GATAYAMTTT[-60,-34] -> gap[15,38] -> TATACT[-20,0]	15.0	38.0
+tjupan_escherichia_coli	E. coli	R_pair	tjupan_escherichia_coli_P2	ATTAAAT[-58,-33] -> gap[17,38] -> TATACT[-20,0]	17.0	38.0
+tjupan_escherichia_coli	E. coli	R_pair	tjupan_escherichia_coli_P3	TTGVCTGWAG[-49,-22] -> gap[5,25] -> TATACT[-20,0]	5.0	25.0
+tjupan_staphylococcus	S. aureus	R_single	tjupan_staphylococcus_S1	FWD(ATGATATAAT) in TSS[-36, -12] (score>3.95)		
+tjupan_staphylococcus	S. aureus	R_single	tjupan_staphylococcus_S2	FWD(ACCCCTTTA) in TSS[-60, -36] (score>4.77)		
+tjupan_staphylococcus	S. aureus	R_single	tjupan_staphylococcus_S3	FWD(CTATASTA) in TSS[-23, -1] (score>4.46)		
+tjupan_staphylococcus	S. aureus	R_pair	tjupan_staphylococcus_P1	ATGATATAAT[-36,-12] -> gap[0,17] -> CTATASTA[-23,-1]	0.0	17.0
+tjupan_staphylococcus	S. aureus	R_pair	tjupan_staphylococcus_P2	ACCCCTTTA[-60,-36] -> gap[8,27] -> ATGATATAAT[-36,-12]	8.0	27.0
+tjupan_staphylococcus	S. aureus	R_pair	tjupan_staphylococcus_P3	TCCBHMMTTY[-60,-40] -> gap[7,31] -> ATGATATAAT[-36,-12]	7.0	31.0

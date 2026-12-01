@@ -1,0 +1,8 @@
+source	sigma	upstream_motif	downstream_motif	n_cooccur_holdout	gap_median_bp	gap_q25	gap_q75
+regulondb_ecoli	Sigma70	CTTTHTTG	GGTADAAT	8	13.5	6.25	17.25
+regulondb_ecoli	Sigma38	CTGGCG	GGCGCTAY	1	12.0	12.0	12.0
+regulondb_ecoli	Sigma32	TTGAAA	RTCMCCAT	3	12.0	11.5	12.0
+regulondb_ecoli	Sigma24	GAACTT	GTCTGA	4	23.0	15.0	31.0
+dbtbs_bsub	SigA	TTGACA	GKTATAAT	12	15.0	14.75	16.5
+dbtbs_bsub	SigB	ATCAHA	KGGGAA	1	36.0	36.0	36.0
+dbtbs_bsub	SigE	ATTCCT	YTCATACA	1	4.0	4.0	4.0

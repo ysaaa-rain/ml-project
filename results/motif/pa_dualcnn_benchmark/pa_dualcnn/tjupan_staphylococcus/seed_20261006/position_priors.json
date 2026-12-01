@@ -1,0 +1,200 @@
+{
+  "PA_F26_Z3_-24": {
+    "pos_min": -35,
+    "pos_max": -11,
+    "primary_zone": "Z3_-24",
+    "tss_median": -11.5,
+    "dual_margin": 0.3832787344315344,
+    "total_ic": 7.624047465273724,
+    "support": 602
+  },
+  "PA_F27_Z2_-35": {
+    "pos_min": -49,
+    "pos_max": -22,
+    "primary_zone": "Z2_-35",
+    "tss_median": -32.5,
+    "dual_margin": 0.14621689617466907,
+    "total_ic": 6.649781557602167,
+    "support": 311
+  },
+  "PA_F08_Z2_-35": {
+    "pos_min": -48,
+    "pos_max": -22,
+    "primary_zone": "Z2_-35",
+    "tss_median": -30.5,
+    "dual_margin": 0.12369095984424866,
+    "total_ic": 7.931256361826141,
+    "support": 253
+  },
+  "PA_F18_Z1_UP": {
+    "pos_min": -60,
+    "pos_max": -36,
+    "primary_zone": "Z1_UP",
+    "tss_median": -43.5,
+    "dual_margin": 0.10836696684950262,
+    "total_ic": 6.488348192627946,
+    "support": 244
+  },
+  "PA_F01_Z4_-10": {
+    "pos_min": -22,
+    "pos_max": 2,
+    "primary_zone": "Z4_-10",
+    "tss_median": -6.5,
+    "dual_margin": 0.07158938366211205,
+    "total_ic": 6.9084189294668175,
+    "support": 193
+  },
+  "PA_F21_Z6_DS": {
+    "pos_min": -5,
+    "pos_max": 10,
+    "primary_zone": "Z6_DS",
+    "tss_median": 8.0,
+    "dual_margin": 0.052762763697138344,
+    "total_ic": 5.941580885481265,
+    "support": 180
+  },
+  "PA_F25_Z1_UP": {
+    "pos_min": -59,
+    "pos_max": -36,
+    "primary_zone": "Z1_UP",
+    "tss_median": -44.5,
+    "dual_margin": 0.05077031123596503,
+    "total_ic": 6.143749219160771,
+    "support": 162
+  },
+  "PA_F10_Z5_TSS": {
+    "pos_min": -10,
+    "pos_max": 12,
+    "primary_zone": "Z5_TSS",
+    "tss_median": 2.5,
+    "dual_margin": 0.03524962884599999,
+    "total_ic": 6.934040298936659,
+    "support": 183
+  },
+  "PA_F13_Z6_DS": {
+    "pos_min": -5,
+    "pos_max": 12,
+    "primary_zone": "Z6_DS",
+    "tss_median": 7.5,
+    "dual_margin": 0.030192377785877487,
+    "total_ic": 6.380839049485029,
+    "support": 147
+  },
+  "PA_F07_Z2_-35": {
+    "pos_min": -51,
+    "pos_max": -22,
+    "primary_zone": "Z2_-35",
+    "tss_median": -35.5,
+    "dual_margin": 0.02800323592948519,
+    "total_ic": 7.856436543692262,
+    "support": 183
+  },
+  "PA_F23_Z1_UP": {
+    "pos_min": -59,
+    "pos_max": -39,
+    "primary_zone": "Z1_UP",
+    "tss_median": -46.5,
+    "dual_margin": 0.022990434450203136,
+    "total_ic": 5.644594957867887,
+    "support": 129
+  },
+  "PA_F06_Z5_TSS": {
+    "pos_min": -11,
+    "pos_max": 13,
+    "primary_zone": "Z5_TSS",
+    "tss_median": 5.0,
+    "dual_margin": 0.019925635851253926,
+    "total_ic": 5.839178931687313,
+    "support": 158
+  },
+  "PA_F04_Z3_-24": {
+    "pos_min": -34,
+    "pos_max": -11,
+    "primary_zone": "Z3_-24",
+    "tss_median": -20.5,
+    "dual_margin": 0.015306213162409883,
+    "total_ic": 5.713488871173654,
+    "support": 162
+  },
+  "PA_F11_Z2_-35": {
+    "pos_min": -50,
+    "pos_max": -22,
+    "primary_zone": "Z2_-35",
+    "tss_median": -28.5,
+    "dual_margin": 0.0065940953176811465,
+    "total_ic": 7.2143806633849845,
+    "support": 120
+  },
+  "PA_F28_Z1_UP": {
+    "pos_min": -59,
+    "pos_max": -38,
+    "primary_zone": "Z1_UP",
+    "tss_median": -45.5,
+    "dual_margin": 0.00046449811978273303,
+    "total_ic": 5.946226698819909,
+    "support": 127
+  },
+  "PA_F15_Z5_TSS": {
+    "pos_min": -11,
+    "pos_max": 12,
+    "primary_zone": "Z5_TSS",
+    "tss_median": 4.5,
+    "dual_margin": -0.010766799719078644,
+    "total_ic": 6.537247941266829,
+    "support": 124
+  },
+  "PA_F14_Z3_-24": {
+    "pos_min": -36,
+    "pos_max": -8,
+    "primary_zone": "Z3_-24",
+    "tss_median": -20.5,
+    "dual_margin": -0.011642456461635566,
+    "total_ic": 6.3585215957469,
+    "support": 96
+  },
+  "PA_F12_Z6_DS": {
+    "pos_min": -5,
+    "pos_max": 12,
+    "primary_zone": "Z6_DS",
+    "tss_median": 7.5,
+    "dual_margin": -0.012473663623352033,
+    "total_ic": 6.046181116881412,
+    "support": 100
+  },
+  "PA_F00_Z3_-24": {
+    "pos_min": -33,
+    "pos_max": -9,
+    "primary_zone": "Z3_-24",
+    "tss_median": -15.5,
+    "dual_margin": -0.015779601198360707,
+    "total_ic": 6.597241578853716,
+    "support": 89
+  },
+  "PA_F19_Z3_-24": {
+    "pos_min": -35,
+    "pos_max": -10,
+    "primary_zone": "Z3_-24",
+    "tss_median": -20.5,
+    "dual_margin": -0.018406571426031464,
+    "total_ic": 6.765515012601852,
+    "support": 100
+  },
+  "PA_F29_Z1_UP": {
+    "pos_min": -58,
+    "pos_max": -37,
+    "primary_zone": "Z1_UP",
+    "tss_median": -42.5,
+    "dual_margin": -0.02429502964787042,
+    "total_ic": 6.441799499627141,
+    "support": 108
+  },
+  "PA_F17_Z6_DS": {
+    "pos_min": -4,
+    "pos_max": 12,
+    "primary_zone": "Z6_DS",
+    "tss_median": 6.5,
+    "dual_margin": -0.02735982824681963,
+    "total_ic": 5.707459189251222,
+    "support": 82
+  }
+}

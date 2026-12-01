@@ -92,3 +92,9 @@ results/motif/tju_streme_v2_20261008/**
 !results/motif/tju_streme_v2_20261008/tjupan_*/*/streme.txt
 !results/motif/tju_streme_v2_20261008/tjupan_*/robustness_tomtom/
 !results/motif/tju_streme_v2_20261008/tjupan_*/robustness_tomtom/tomtom.tsv
+
+# PA-DualCNN benchmark publication allowlist: keep binary checkpoints and
+# restricted-source (RegulonDB/DBTBS) intermediate STREME/PWM artifacts local.
+results/motif/pa_dualcnn_benchmark/**/*.pt
+results/motif/pa_dualcnn_benchmark/sigma_streme/**
+results/motif/pa_dualcnn_benchmark/sigma_pa_dualcnn/**
