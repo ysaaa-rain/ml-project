@@ -1,0 +1,5 @@
+species	species_short	budget	total_minus10_sites	hit_tol0	missed_tol0	missed_outside_candidate_windows	missed_filtered_by_q95_but_hit_q90	missed_recovered_within_5bp_tol	missed_with_ge3_mismatches_vs_TATAAT
+tjupan_escherichia_coli	E. coli	TOP5	26	8	18	0	8	0	6
+tjupan_escherichia_coli	E. coli	ALL	26	10	16	0	8	2	6
+tjupan_bacillus_subtilis	B. subtilis	TOP5	218	153	65	0	52	1	10
+tjupan_bacillus_subtilis	B. subtilis	ALL	218	162	56	0	46	2	10

@@ -1,0 +1,20 @@
+source	sigma	disc_pos	dev_pos	hold_pos	total_pos	unique_clusters	disc_other_neg	hold_other_neg	in_table3_rq2	in_exp6_combo	status_note
+regulondb_ecoli	Sigma24	45	8	13	66	66	715.0	202.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+regulondb_ecoli	Sigma28	10	1	1	12	12			False	False	Excluded: Total n=12 (<20) & Discovery n=10 (<=10)
+regulondb_ecoli	Sigma32	34	5	13	52	52	726.0	202.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+regulondb_ecoli	Sigma38	84	10	16	110	109	676.0	199.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+regulondb_ecoli	Sigma54	14	1	6	21	21	746.0	209.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+regulondb_ecoli	Sigma70	583	67	167	817	792	177.0	48.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+dbtbs_bsub	SigA	163	24	62	249	246	86.0	20.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+dbtbs_bsub	SigB	22	3	4	29	29	227.0	78.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+dbtbs_bsub	SigD	5	3	1	9	9			False	False	Excluded: Total n=9 (<20) & Discovery n=5 (<=10)
+dbtbs_bsub	SigE	22	2	9	33	33	227.0	73.0	True	True	Included in both Table 3 RQ2 & Exp 6 combination analysis
+dbtbs_bsub	SigF	7	0	1	8	8			False	False	Excluded: Total n=8 (<20) & Discovery n=7 (<=10)
+dbtbs_bsub	SigG	24	1	4	29	29	225.0	78.0	True	False	In Table 3 RQ2; omitted from Exp 6 combination table due to tiny Holdout (n=4) & single-split non-sig
+dbtbs_bsub	SigH	10	1	6	17	17			False	False	Excluded: Total n=17 (<20) & Discovery n=10 (<=10)
+dbtbs_bsub	SigI	1	0	0	1	1			False	False	Excluded: Total n=1 (<20) & Discovery n=1 (<=10)
+dbtbs_bsub	SigK	18	3	3	24	24	231.0	79.0	True	False	In Table 3 RQ2; omitted from Exp 6 combination table due to tiny Holdout (n=3) & single-split non-sig
+dbtbs_bsub	SigL	2	1	0	3	3			False	False	Excluded: Total n=3 (<20) & Discovery n=2 (<=10)
+dbtbs_bsub	SigM	1	0	0	1	1			False	False	Excluded: Total n=1 (<20) & Discovery n=1 (<=10)
+dbtbs_bsub	SigW	10	0	2	12	12			False	False	Excluded: Total n=12 (<20) & Discovery n=10 (<=10)
+dbtbs_bsub	SigX	4	0	1	5	5			False	False	Excluded: Total n=5 (<20) & Discovery n=4 (<=10)

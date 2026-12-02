@@ -1,0 +1,5 @@
+species	species_short	source_ref	element_type	n_sites	tss_center_median	tss_center_iqr	tss_center_std	tss_center_range	mean_mismatches_vs_canon	frac_exact_canon	frac_le1_mismatch	frac_ge3_mismatch	ref_pwm_total_ic_bits
+tjupan_escherichia_coli	E. coli	RegulonDB	minus10	26	-9.5	2.0	2.4372115213907883	[-16.5, -6.5]	1.9230769230769231	0.038461538461538464	0.38461538461538464	0.2692307692307692	3.9890297408019917
+tjupan_escherichia_coli	E. coli	RegulonDB	minus35	20	-33.0	4.25	3.045272436174852	[-38.5, -28.5]	2.75	0.0	0.1	0.6	2.8447065533816844
+tjupan_bacillus_subtilis	B. subtilis	DBTBS	minus10	218	-9.5	1.0	1.0145956356567862	[-12.5, -5.5]	1.2477064220183487	0.16972477064220184	0.6422018348623854	0.05504587155963303	6.423410639754202
+tjupan_bacillus_subtilis	B. subtilis	DBTBS	minus35	198	-32.5	2.0	1.294583828942911	[-35.5, -28.5]	1.9545454545454546	0.10101010101010101	0.3383838383838384	0.32323232323232326	4.287486040709458

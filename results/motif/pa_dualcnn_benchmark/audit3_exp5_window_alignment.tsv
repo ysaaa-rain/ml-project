@@ -1,0 +1,30 @@
+audit_part	item	tss_bounds	status_or_metric	value_1	value_2	note
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank1_PA_F00_Z4_-10_TATACT	[-20, 0] (w=6)	Partially clipped at [-60,-51] or [+1,+20]	-8.5		Zone=Z4_-10; in TOP5=True
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank2_PA_F05_Z4_-10_HRATAAAA	[-24, 2] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	-9.5		Zone=Z4_-10; in TOP5=True
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank3_PA_F13_Z4_-10_CTGRTATA	[-23, -1] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	-11.5		Zone=Z4_-10; in TOP5=True
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank4_PA_F22_Z4_-10_TTDAGTDAAC	[-23, 0] (w=10)	Partially clipped at [-60,-51] or [+1,+20]	-6.5		Zone=Z4_-10; in TOP5=True
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank5_PA_F11_Z1_UP_ATTAAAT	[-58, -33] (w=7)	Partially clipped at [-60,-51] or [+1,+20]	-42.5		Zone=Z1_UP; in TOP5=True
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank6_PA_F24_Z4_-10_ATCATACCAA	[-24, 1] (w=10)	Partially clipped at [-60,-51] or [+1,+20]	-8.5		Zone=Z4_-10; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank7_PA_F20_Z1_UP_GATAYAMTTT	[-60, -34] (w=10)	Partially clipped at [-60,-51] or [+1,+20]	-41.5		Zone=Z1_UP; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank8_PA_F26_Z2_-35_TTGVCTGWAG	[-49, -22] (w=10)	Fully inside [-50,-1]	-30.5		Zone=Z2_-35; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank9_PA_F02_Z6_DS_ATRACCAG	[-5, 12] (w=8)	Excluded (outside [-50,-1])	8.5		Zone=Z6_DS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank10_PA_F01_Z6_DS_ACAKGAAC	[-4, 12] (w=8)	Excluded (outside [-50,-1])	7.5		Zone=Z6_DS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank11_PA_F18_Z4_-10_ABGACYCAA	[-23, 3] (w=9)	Partially clipped at [-60,-51] or [+1,+20]	-4.0		Zone=Z4_-10; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank12_PA_F28_Z3_-24_TKGGCTGTCA	[-37, -12] (w=10)	Fully inside [-50,-1]	-21.5		Zone=Z3_-24; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank13_PA_F12_Z3_-24_CTGGTTG	[-36, -13] (w=7)	Fully inside [-50,-1]	-22.0		Zone=Z3_-24; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank14_PA_F30_Z1_UP_GTSBACSAGS	[-59, -34] (w=10)	Partially clipped at [-60,-51] or [+1,+20]	-42.5		Zone=Z1_UP; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank15_PA_F16_Z3_-24_CCGCVRTTD	[-35, -9] (w=9)	Fully inside [-50,-1]	-17.0		Zone=Z3_-24; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank16_PA_F29_Z2_-35_GYCCGTGGCG	[-49, -20] (w=10)	Fully inside [-50,-1]	-31.0		Zone=Z2_-35; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank17_PA_F10_Z1_UP_TCCGGADA	[-60, -35] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	-44.5		Zone=Z1_UP; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank18_PA_F08_Z6_DS_AGGWGMWC	[-4, 12] (w=8)	Excluded (outside [-50,-1])	9.5		Zone=Z6_DS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank19_PA_F06_Z1_UP_AGATKASC	[-60, -34] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	-43.5		Zone=Z1_UP; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank20_PA_F15_Z5_TSS_CAAATGGA	[-11, 12] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	4.5		Zone=Z5_TSS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank21_PA_F17_Z6_DS_TDDCCGTGC	[-3, 11] (w=9)	Excluded (outside [-50,-1])	8.0		Zone=Z6_DS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank22_PA_F14_Z5_TSS_TBCAACCR	[-12, 12] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	4.5		Zone=Z5_TSS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank23_PA_F27_Z6_DS_TAGGTGMTRC	[-5, 10] (w=10)	Excluded (outside [-50,-1])	8.5		Zone=Z6_DS; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank24_PA_F21_Z1_UP_GGCGDSGGTG	[-60, -35] (w=10)	Partially clipped at [-60,-51] or [+1,+20]	-41.5		Zone=Z1_UP; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank25_PA_F09_Z4_-10_VGCVAACC	[-26, 2] (w=8)	Partially clipped at [-60,-51] or [+1,+20]	-8.5		Zone=Z4_-10; in TOP5=False
+Motif Window Coverage (26 E. coli PA-DualCNN)	Rank26_PA_F23_Z1_UP_GCRTGKGCBC	[-60, -37] (w=10)	Partially clipped at [-60,-51] or [+1,+20]	-44.5		Zone=Z1_UP; in TOP5=False
+Holdout 81nt vs 50nt Ablation	TJU E. coli Holdout full 81nt [-60,+20] TOP5	[-60, +20]	AUROC_nat / AUROC_shuf / Dual_AUROC	0.7240892441493296	0.5879802426061909	Dual_AUROC=0.656; inside=5, clipped=16, excluded=5
+Holdout 81nt vs 50nt Ablation	TJU E. coli Holdout truncated 50nt [-50,-1] TOP5	[-50, -1]	AUROC_nat / AUROC_shuf / Dual_AUROC	0.727806246729579	0.5896943080855207	Dual_AUROC=0.659; Dual_AUROC drop=-0.003
+50nt Mapped vs 81nt BG-Padded Check	11,353 Strength Promoters TOP5-applicable	[-50,-1] -> index [10:60] in 81nt	Spearman(mapped50, padded81) & partial_rho_gc	0.9390654337992363	0.07766868178219515	mapped50 partial_rho_gc=0.0685 (p=2.7e-13) vs bg_padded81 partial_rho_gc=0.0777 (p=1.2e-16)

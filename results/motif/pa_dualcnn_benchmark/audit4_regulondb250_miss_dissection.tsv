@@ -1,0 +1,11 @@
+analysis_section	category	hit_count	hit_pct	missed_count	missed_pct	total_250_count	fisher_p_diff	note
+Part A: Sigma Composition (Hit vs Missed)	Any Sigma70 (pure or dual)	40	0.6451612903225806	100	0.5319148936170213	140	0.14068515927602548	Hit N=62 (24.8%), Missed N=188 (75.2%)
+Part A: Sigma Composition (Hit vs Missed)	Pure Sigma70 only	35	0.5645161290322581	88	0.46808510638297873	123	0.24116420049082463	Hit N=62 (24.8%), Missed N=188 (75.2%)
+Part A: Sigma Composition (Hit vs Missed)	Pure Alternative Non-Sigma70 (38/24/32/54)	8	0.12903225806451613	21	0.11170212765957446	29	0.8191632941301068	Hit N=62 (24.8%), Missed N=188 (75.2%)
+Part A: Sigma Composition (Hit vs Missed)	Unknown Sigma annotation	14	0.22580645161290322	67	0.35638297872340424	81	0.061698724004029634	Hit N=62 (24.8%), Missed N=188 (75.2%)
+Part B: Mutually Exclusive Missed Dissection	1. Confirmed Alternative Non-Sigma70 (38/24/32/54)	0	0.0	21	0.11170212765957446	21		Biologically lacks canonical Sigma70 -35/-10 pair
+Part B: Mutually Exclusive Missed Dissection	2. Unannotated / Unknown Sigma promoters	0	0.0	67	0.35638297872340424	67		Unannotated in RegulonDB; 40 carry core -10 hit alone
+Part B: Mutually Exclusive Missed Dissection	3. Sigma70: Both boxes hit q90, filtered by strict spacing/order	0	0.0	6	0.031914893617021274	6		Upstream+Downstream >q90 but spacer outside strict Discovery [p10,p90]
+Part B: Mutually Exclusive Missed Dissection	4. Sigma70: Core -10 / Extended -10 only (lacks -35/UP pair)	0	0.0	71	0.3776595744680851	71		Single -10 active without canonical -35; TGn motif present in 29/71
+Part B: Mutually Exclusive Missed Dissection	5. Sigma70: Sub-threshold motifs recovered by Relaxed T1/T4	0	0.0	22	0.11702127659574468	22		Recovered when loosening threshold q85/q80 or spacing ±3bp
+Part B: Mutually Exclusive Missed Dissection	6. Sigma70: Weak / degenerate / non-canonical initiation	0	0.0	1	0.005319148936170213	1		Weak degenerate sites or factor-dependent initiation even below q80
