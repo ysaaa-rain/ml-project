@@ -9,10 +9,10 @@
   - [`summary.md`](pa_dualcnn_benchmark/summary.md)：实验 1–4 核心数据表与 24 个双验证基序摘要
   - [`extended_summary.md`](pa_dualcnn_benchmark/extended_summary.md)：实验 5、实验 6 与探索性调控语法建模数据摘要
   - [`audit_followup_summary.md`](pa_dualcnn_benchmark/audit_followup_summary.md)：7 方法参数公平性敏感性、大肠杆菌召回归因、8 组小众 $\sigma$ 5 折交叉验证、实验 5 生物学标杆、调控语法 6 档权衡及漏检解剖
-- **实验 1–4 主表**：`main_table1_six_species.tsv`、`main_table1_six_species_all_runs.tsv`、`main_table2_rq1_known_novel.tsv`、`main_table3_rq2_sigma.tsv`、`main_table4_rq3_transfer.tsv`、`per_motif_holdout_dev_tests.tsv`、`pa_dualcnn_verified_motifs.tsv`、`rq1_tomtom_cosine_matches.tsv`、`rq2_sigma_spacers.tsv`、`rq3_cross_species_matrix.tsv`
+- **实验 1–4 主表**：`main_table1_six_species.tsv`、`main_table1_six_species_all_runs.tsv`、`main_table2_rq1_known_novel.tsv`、`main_table3_rq2_sigma.tsv`、`main_table4_rq3_transfer.tsv`、`per_motif_holdout_dev_tests.tsv`、`pa_dualcnn_verified_motifs.tsv`、`rq1_tomtom_cosine_matches.tsv`、`rq2_sigma_spacers.tsv`、`rq2_sigma_logo_manifest.tsv`、`rq3_cross_species_matrix.tsv`、`exp3_model_component_ablation.tsv`、`exp3_four_step_ablation.tsv`
 - **实验 5 / 6 / 调控语法扩展表**：`exp5_strength_method_comparison.tsv`、`exp5_strength_per_motif.tsv`、`exp6_cooccurrence_six_species.tsv`、`exp6_cooccurrence_summary.tsv`、`exp6_sigma_combinations.tsv`、`exp_grammar_rules.tsv`、`exp_grammar_holdout.tsv`、`exp_grammar_external.tsv`、`exp_grammar_strength_tiers.tsv`
 - **公平性审计与深入诊断表**：`audit1_*.tsv`、`audit2_*.tsv`、`audit3_*.tsv`、`audit4_*.tsv` 共 13 份全量明细表
-- **图表目录 (`figures/`)**：`fig1_six_species_benchmark.png` 至 `fig8_grammar_tradeoff_and_miss_dissection.png`（300 DPI）
+- **图表目录 (`figures/`)**：`fig1_six_species_benchmark.png` 至 `fig9_exp3_four_step_ablation.png`（含 `fig3b_rq2_sigma_logos.png` 总览与 `figures/sigma_logos/` 下 10 张逐 $\sigma$ 组 Rank-1/Rank-2 序列 Logo，均 300 DPI）
 - **TJU 公开基序权重**：`pa_dualcnn/tjupan_*/seed_*/` 下的 `motifs.meme`、`position_priors.json`、`decisions.json` 与 `cnn_shift/tjupan_*/seed_*/motifs.meme`
 
 ### 2. [`tju_streme_v2_20261008/`](tju_streme_v2_20261008/)

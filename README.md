@@ -13,7 +13,7 @@
 | **主评测汇总数据** | [`results/motif/pa_dualcnn_benchmark/summary.md`](results/motif/pa_dualcnn_benchmark/summary.md) | 实验 1–4 核心汇总表与 24 个双验证基序列表（`main_table1..4.tsv`） |
 | **功能强弱与语法汇总** | [`results/motif/pa_dualcnn_benchmark/extended_summary.md`](results/motif/pa_dualcnn_benchmark/extended_summary.md) | 实验 5 强度关联、实验 6 共现间距、形式化调控语法汇总表 |
 | **公平性与稳健性审计表** | [`results/motif/pa_dualcnn_benchmark/audit_followup_summary.md`](results/motif/pa_dualcnn_benchmark/audit_followup_summary.md) | 7 方法控制敏感性、大肠杆菌召回剖析、8 组小众 $\sigma$ 5 折 CV、教科书天花板对照与 6 档语法权衡表 |
-| **完整可视化图表** | [`results/motif/pa_dualcnn_benchmark/figures/`](results/motif/pa_dualcnn_benchmark/figures/) | `fig1` 至 `fig8` 共 8 张 300 DPI 实验结果图 |
+| **完整可视化图表** | [`results/motif/pa_dualcnn_benchmark/figures/`](results/motif/pa_dualcnn_benchmark/figures/) | `fig1` 至 `fig9`（含 `fig3b` 全 10 组 $\sigma$ 序列 Logo 与 `sigma_logos/` 单图） |
 | **文档与数据目录** | [`docs/README.md`](docs/README.md) · [`results/motif/README.md`](results/motif/README.md) | 文档资产、底层哈希审计证据及实验输出目录索引 |
 
 ---
@@ -80,8 +80,11 @@ python -m experiments.pa_dualcnn_benchmark.run_benchmark
 # 运行实验 5、实验 6 与调控语法建模（生成 exp5/6/grammar 表及 fig5-fig6）
 python -m experiments.pa_dualcnn_benchmark.run_extended_experiments
 
-# 运行参数公平性敏感性重跑、5 折簇隔离 CV、生物学天花板对照及 6 档语法梯度扫描（生成 audit* 表及 fig7-fig8）
+# 运行参数公平性敏感性验证、5 折簇隔离 CV、生物学天花板对照及 6 档语法梯度扫描（生成 audit* 表及 fig7-fig8）
 python -m experiments.pa_dualcnn_benchmark.run_audit_followup
+
+# 生成实验 3 模型三阶/四步消融表与 RQ2 全部 10 组 σ 因子序列 Logo（生成 exp3_*、rq2_sigma_logo_manifest.tsv、fig3b、sigma_logos/ 与 fig9）
+python -m experiments.pa_dualcnn_benchmark.run_exp3_and_logos
 
 # 运行核心单元与数据一致性测试
 python -m pytest -q

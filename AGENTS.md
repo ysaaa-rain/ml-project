@@ -9,7 +9,7 @@
   - RegulonDB *E. coli* 提供 $\sigma$ 因子特异性子集与 250 条（242 独立簇）非重叠外部验证集。官方 GFF3 `Sequence` 字段本身为转录方向，不得再对负链记录做二次反向互补。
   - DBTBS *B. subtilis* 提供基于 `NC_000964.2` 校准的 $\sigma$ 因子子集及与 RegulonDB 合计 462 个精确投影 `-10` / `-35` 真实坐标，用于机制注释与坐标恢复评估。
   - *E. coli* 定量表达强度数据集（`E_coli.txt` 50 bp `[-50, -1]`）剔除与 TJU Discovery 重叠样本后保留 11,353 条，用于启动子功能活性关联。
-- **主实验代码**：[`experiments/pa_dualcnn_benchmark/`](experiments/pa_dualcnn_benchmark/)（`model.py`、`run_benchmark.py`、`run_extended_experiments.py`、`run_audit_followup.py`）。
+- **主实验代码**：[`experiments/pa_dualcnn_benchmark/`](experiments/pa_dualcnn_benchmark/)（`model.py`、`run_benchmark.py`、`run_extended_experiments.py`、`run_audit_followup.py`、`run_exp3_and_logos.py`）。
 - **权威文档与结果入口**：
   - 项目总览：[`README.md`](README.md)
   - 方法与完整结果详解：[`reports/实验方法与结果详解.md`](reports/实验方法与结果详解.md)
