@@ -1,17 +1,19 @@
-# motif 结果目录约定
+# motif 实验输出目录说明
 
-本目录只保留当前仍有明确证据边界的 motif 派生产物。原始 FASTA、下载数据、完整 MEME HTML/XML、临时日志、大型缓存等不作为本目录正式结果；每个正式 run 必须记录输入哈希、工具版本、参数、样本量、输出哈希和证据限制。
+本目录保存各模型在冻结防泄漏数据集上的正式聚合结果、位置先验、评估表与出版级图表。原始 FASTA 序列、二进制权重文件（`.pt`）、包含受限来源序列的逐位点扫描文本及中间 HTML/XML 文件均由仓库过滤规则留在本地，不纳入公开结果集。
 
-## 2026-10-05 清理状态
+## 目录结构索引
 
-已确认旧 RegulonDB 处理对 1,985 条已按转录方向提供的负链序列再次 reverse-complement，旧记录级 holdout 还存在近同源跨 split 泄漏。因此以下旧派生结果已经从当前工作树删除，不再作为课程报告或后续分析输入：
+### 1. [`pa_dualcnn_benchmark/`](pa_dualcnn_benchmark/)（核心基准与完整结论输出）
+- **文字汇总文档**：
+  - [`summary.md`](pa_dualcnn_benchmark/summary.md)：实验 1–4 核心数据表与 24 个双验证基序摘要
+  - [`extended_summary.md`](pa_dualcnn_benchmark/extended_summary.md)：实验 5、实验 6 与探索性调控语法建模数据摘要
+  - [`audit_followup_summary.md`](pa_dualcnn_benchmark/audit_followup_summary.md)：7 方法参数公平性敏感性、大肠杆菌召回归因、8 组小众 $\sigma$ 5 折交叉验证、实验 5 生物学标杆、调控语法 6 档权衡及漏检解剖
+- **实验 1–4 主表**：`main_table1_six_species.tsv`、`main_table1_six_species_all_runs.tsv`、`main_table2_rq1_known_novel.tsv`、`main_table3_rq2_sigma.tsv`、`main_table4_rq3_transfer.tsv`、`per_motif_holdout_dev_tests.tsv`、`pa_dualcnn_verified_motifs.tsv`、`rq1_tomtom_cosine_matches.tsv`、`rq2_sigma_spacers.tsv`、`rq3_cross_species_matrix.tsv`
+- **实验 5 / 6 / 调控语法扩展表**：`exp5_strength_method_comparison.tsv`、`exp5_strength_per_motif.tsv`、`exp6_cooccurrence_six_species.tsv`、`exp6_cooccurrence_summary.tsv`、`exp6_sigma_combinations.tsv`、`exp_grammar_rules.tsv`、`exp_grammar_holdout.tsv`、`exp_grammar_external.tsv`、`exp_grammar_strength_tiers.tsv`
+- **公平性审计与深入诊断表**：`audit1_*.tsv`、`audit2_*.tsv`、`audit3_*.tsv`、`audit4_*.tsv` 共 13 份全量明细表
+- **图表目录 (`figures/`)**：`fig1_six_species_benchmark.png` 至 `fig8_grammar_tradeoff_and_miss_dissection.png`（300 DPI）
+- **TJU 公开基序权重**：`pa_dualcnn/tjupan_*/seed_*/` 下的 `motifs.meme`、`position_priors.json`、`decisions.json` 与 `cnn_shift/tjupan_*/seed_*/motifs.meme`
 
-- `m3_20260930/`：基于旧 3,807 条 RegulonDB 输入的 MEME/Tomtom 汇总与矩阵；
-- `regulondb_sigma_fimo_20261004/`：基于修复前六 sigma 输入的 FIMO/coverage/specificity/spacing；
-- `regulondb_sigma_holdout_20261004/`：基于修复前输入和旧记录级 80/20 切分的 holdout 复核。
-
-删除的是**确定由错误输入产生的派生结果**；原始 RegulonDB 下载快照、原始 GFF3/基因组及新的 G0 修复数据不删除。Git 历史仍可用于审计旧文件，但当前分支不得继续引用这些结果作为科学证据。
-
-当前数据角色为：TJU Pan / PromLoop 六物种是 RQ1/RQ3 主序列数据；RegulonDB/DBTBS 主要用于 sigma annotation、机制解释和同物种跨数据集验证。在新数据方案验收前不运行新的正式 MEME/FIMO。
-
-现存 `tjupan_m3_20261003/` 属于 TJU 主数据的**历史探索结果**。其输入不是上述 RegulonDB 方向错误数据，因此本轮不因 RegulonDB 清理而删除；但正式新实验仍需先完成标签一致性、exact/RC/近同源隔离和背景敏感性验收，不能自动把历史结果升级为最终结果。
+### 2. [`tju_streme_v2_20261008/`](tju_streme_v2_20261008/)
+- TJU 六物种在 `natural_control` 与 `dinucleotide_null` 双背景下的标准化 `STREME` 基线输出、`streme.txt` 矩阵与 `run_manifest.json` 校验清单。
